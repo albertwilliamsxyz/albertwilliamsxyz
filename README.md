@@ -6,6 +6,47 @@
 
 Based in UTC-4 (full US Eastern overlap) | Fluent English & native Spanish | Open to remote engineering roles and B2B contracts.
 
+### Interactive builds
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/albertwilliamsxyz/manas">
+        <img src="./manas.gif" alt="Manas — PureScript WebXR/WebGL2 Engine" width="100%" />
+      </a>
+      <br />
+      <b><a href="https://github.com/albertwilliamsxyz/manas">Manas — Spatial WebXR Engine</a></b><br />
+      <sub>25-joint hand tracking, lighting &amp; scene interaction written from scratch in PureScript on raw WebGL2 (~2,300 LOC, zero 3D libraries).</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://josewilliams.dev">
+        <img src="./drone-simulator.gif" alt="Cross-Platform FPV Drone Simulator" width="100%" />
+      </a>
+      <br />
+      <b><a href="https://josewilliams.dev">FPV Drone Flight Simulator</a></b><br />
+      <sub>Real-time 3D rigid-body flight physics &amp; telemetry running across browser, desktop, mobile, and VR headsets from one codebase.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://josewilliams.dev">
+        <img src="./bullet-hell.gif" alt="Real-Time Multiplayer Bullet-Hell" width="100%" />
+      </a>
+      <br />
+      <b><a href="https://josewilliams.dev">Synchronized Multiplayer Bullet-Hell</a></b><br />
+      <sub>Deterministic real-time state sync across players under heavy projectile load, built on my custom cross-device multiplayer engine.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://josewilliams.dev">
+        <img src="./josewilliams-dev.gif" alt="josewilliams.dev Interactive Portfolio" width="100%" />
+      </a>
+      <br />
+      <b><a href="https://josewilliams.dev">josewilliams.dev — Interactive Portfolio</a></b><br />
+      <sub>Custom procedural ASCII shaders, kinetic typography &amp; bilingual interactive playback built without heavy UI frameworks.</sub>
+    </td>
+  </tr>
+</table>
+
 ### Engineering focus
 
 - **Multi-tenant backend systems:** Python/Django, TypeScript/Node.js (NestJS), Go/gRPC, PostgreSQL, tenant-isolated query execution, and data-driven rules engines.
