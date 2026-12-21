@@ -15,8 +15,8 @@ Based in UTC-4 (full US Eastern overlap) | Fluent English & native Spanish | Ope
         <img src="./manas.gif" alt="Manas — PureScript WebXR/WebGL2 Engine" width="100%" />
       </a>
       <br />
-      <b><a href="https://github.com/albertwilliamsxyz/manas">Manas — Spatial WebXR Engine</a></b><br />
-      <sub>25-joint hand tracking, lighting &amp; scene interaction written from scratch in PureScript on raw WebGL2 (~2,300 LOC, zero 3D libraries).</sub>
+      <b><a href="https://github.com/albertwilliamsxyz/manas">Manas | Spatial WebXR Engine</a></b><br />
+      <sub>First iteration of a VR engine I've been workig on written from scratch in PureScript on raw WebGL2 (~2,300 LOC, zero 3D libraries).</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://josewilliams.dev">
@@ -41,7 +41,7 @@ Based in UTC-4 (full US Eastern overlap) | Fluent English & native Spanish | Ope
         <img src="./josewilliams-dev.gif" alt="josewilliams.dev Interactive Portfolio" width="100%" />
       </a>
       <br />
-      <b><a href="https://josewilliams.dev">josewilliams.dev — Interactive Portfolio</a></b><br />
+      <b><a href="https://josewilliams.dev">josewilliams.dev | Interactive Portfolio</a></b><br />
       <sub>Custom procedural ASCII shaders, kinetic typography &amp; bilingual interactive playback built without heavy UI frameworks.</sub>
     </td>
   </tr>
