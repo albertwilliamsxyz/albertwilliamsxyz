@@ -19,7 +19,7 @@ Based in UTC-4 (full US Eastern overlap) | Fluent English & native Spanish | Ope
       <sub>First iteration of a VR engine I've been workig on written from scratch in PureScript on raw WebGL2 (~2,300 LOC, zero 3D libraries).</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://josewilliams.dev">
+      <a href="https://drones.josewilliams.dev">
         <img src="./drone-simulator.gif" alt="Cross-Platform FPV Drone Simulator" width="100%" />
       </a>
       <br />
