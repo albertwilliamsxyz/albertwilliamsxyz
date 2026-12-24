@@ -23,7 +23,7 @@ Based in UTC-4 (full US Eastern overlap) | Fluent English & native Spanish | Ope
         <img src="./drone-simulator.gif" alt="Cross-Platform FPV Drone Simulator" width="100%" />
       </a>
       <br />
-      <b><a href="https://josewilliams.dev">FPV Drone Flight Simulator</a></b><br />
+      <b><a href="https://drones.josewilliams.dev">FPV Drone Flight Simulator</a></b><br />
       <sub>Real-time 3D rigid-body flight physics &amp; telemetry running across browser, desktop, mobile, and VR headsets from one codebase.</sub>
     </td>
   </tr>
